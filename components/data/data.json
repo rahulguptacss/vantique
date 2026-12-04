@@ -57,7 +57,7 @@
       "logo": "/logo/logo.png",
       "description": "Timeless Swiss mechanical watches and authenticated archival calibres curated for discerning collectors across Geneva and New York.",
       "quick_links_title": "Atelier Navigation",
-      "contact_title": "Private Salon",
+      "contact_title": "Private Services",
       "address": "123 Education Lane, New York, NY 10001",
       "phone": "+100000000000",
       "phone_href": "tel:+100000000000",
@@ -218,7 +218,7 @@
               "image_alt": "Vantique skeletonized 18k gold tourbillon mechanical wristwatch",
               "trust_badge": {
                 "rating": "4.9 / 5",
-                "rating_text": "Verified Collector Satisfaction Across Salons",
+                "rating_text": "Verified Collector Satisfaction Across Services",
                 "stat_value": "4,200+",
                 "stat_text": "Authenticated Mechanical Timepieces Placed"
               },
@@ -342,7 +342,7 @@
               "eyebrow": "The Vantique Standard",
               "title": "Crafted Beyond",
               "title_highlight": "Ordinary Measure",
-              "subtitle": "Every mechanical timepiece entering our salon undergoes exhaustive micro-inspection before carrying the Vantique seal.",
+              "subtitle": "Every mechanical timepiece entering our services undergoes exhaustive micro-inspection before carrying the Vantique seal.",
               "image": "/img/collection-tourbillon.webp",
               "image_alt": "Vantique skeletonized 18k gold tourbillon mechanical timepiece",
               "showcase_badge": "Guaranteed Provenance",
@@ -467,7 +467,7 @@
               "eyebrow": "Clientele Reflections",
               "title": "Trusted by Discerning",
               "title_highlight": "Collectors",
-              "subtitle": "Private reflections from patrons who acquired rare mechanical calibres and entrusted heirloom watches through our salon.",
+              "subtitle": "Private reflections from patrons who acquired rare mechanical calibres and entrusted heirloom watches through our services.",
               "overall_rating": "4.9 / 5.0",
               "reviews_count": "420+ Verified Patrons",
               "prev_aria": "Previous patron review",
@@ -504,12 +504,12 @@
               "id": "contact",
               "eyebrow": "Contact Us",
               "title": "Reserve a Private",
-              "title_highlight": "Salon Viewing",
+              "title_highlight": "Services Viewing",
               "subtitle": "Connect directly with our senior horologist for discreet watch viewings, reference sourcing, or movement servicing.",
               "info": {
-                "address_title": "Flagship Salon",
+                "address_title": "Flagship Services",
                 "address": "123 Education Lane, New York, NY 10001",
-                "hours_title": "Salon Hours",
+                "hours_title": "Service Hours",
                 "hours": "Mon - Sat: 10:00 AM - 7:00 PM EST",
                 "phone_title": "Concierge Desk",
                 "phone": "+100000000000",
@@ -561,7 +561,7 @@
               "support_box": {
                 "title": "Seek Tailored Sourcing Advice?",
                 "subtitle": "Speak directly with our senior horologist regarding specific references, movement specs, or strap sizing.",
-                "button_text": "Contact Salon Concierge",
+                "button_text": "Contact Services Concierge",
                 "button_href": "#contact"
               },
               "items": [
