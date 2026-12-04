@@ -1,7 +1,7 @@
 {
   "common": {
     "Header": {
-      "logo_text": "Vantique Watches & Jewellery",
+      "logo_text": "Vantique Haute Horlogerie",
       "logo": "/logo/logo.png",
       "top_bar": {
         "address": "123 Education Lane, New York, NY 10001",
@@ -53,9 +53,9 @@
       "close_menu_aria": "Close navigation menu"
     },
     "Footer": {
-      "logo_text": "Vantique Watches & Jewellery",
+      "logo_text": "Vantique Haute Horlogerie",
       "logo": "/logo/logo.png",
-      "description": "Timeless haute horlogerie and GIA-certified high jewellery curated for discerning collectors across Geneva and New York.",
+      "description": "Timeless Swiss mechanical watches and authenticated archival calibres curated for discerning collectors across Geneva and New York.",
       "quick_links_title": "Atelier Navigation",
       "contact_title": "Private Salon",
       "address": "123 Education Lane, New York, NY 10001",
@@ -159,8 +159,8 @@
               "title": "Home",
               "pageName": "Home",
               "metadata": {
-                "title": "Vantique | Haute Horlogerie & Fine Diamond Jewellery",
-                "description": "Discover Vantique rare Swiss mechanical timepieces, bespoke diamond jewellery, master restoration, and private collector consultations."
+                "title": "Vantique | Swiss Mechanical Watches & Haute Horlogerie",
+                "description": "Discover Vantique rare Swiss mechanical timepieces, tourbillons, master calibre restoration, and private collector consultations."
               },
               "components": [
                 {
@@ -205,22 +205,22 @@
           "sections": {
             "hero": {
               "id": "home",
-              "eyebrow": "Haute Horlogerie & Fine Jewellery",
+              "eyebrow": "Swiss Haute Horlogerie",
               "title_start": "Where Rare Timepieces",
               "title_highlight": "Meet Eternal",
-              "title_end": "Brilliance",
-              "description": "Each Vantique complication and hand-set diamond creation embodies decades of Swiss mechanical mastery, ethical gemstone provenance, and enduring heirloom elegance.",
+              "title_end": "Precision",
+              "description": "Each Vantique complication and chronometer embodies decades of Swiss mechanical mastery, verified archival provenance, and enduring heirloom elegance.",
               "primary_button_text": "Explore Collections",
               "primary_button_href": "#services",
               "secondary_button_text": "Book Private Viewing",
               "secondary_button_href": "#contact",
-              "image": "/img/hero-luxury.webp",
-              "image_alt": "Champagne-gold Swiss chronograph and oval solitaire diamond ring on midnight velvet",
+              "image": "/img/collection-tourbillon.webp",
+              "image_alt": "Vantique skeletonized 18k gold tourbillon mechanical wristwatch",
               "trust_badge": {
                 "rating": "4.9 / 5",
                 "rating_text": "Verified Collector Satisfaction Across Salons",
                 "stat_value": "4,200+",
-                "stat_text": "Authenticated Timepieces & Bespoke Jewels Placed"
+                "stat_text": "Authenticated Mechanical Timepieces Placed"
               },
               "features_strip": [
                 {
@@ -228,8 +228,8 @@
                   "text": "COSC-Certified Calibres"
                 },
                 {
-                  "icon": "gem",
-                  "text": "GIA-Graded Conflict-Free Diamonds"
+                  "icon": "award",
+                  "text": "6-Position Timing Certified"
                 },
                 {
                   "icon": "shield",
@@ -241,21 +241,21 @@
               "id": "about",
               "eyebrow": "About Us",
               "title": "Five Decades of",
-              "title_highlight": "Master Craftsmanship",
-              "description": "Founded by horologists and master gem-setters united by an obsession for precision, Vantique curates investment-grade mechanical watches and custom 18k gold jewellery built to pass across generations.",
+              "title_highlight": "Watchmaking Mastery",
+              "description": "Founded by master horologists united by an obsession for precision, Vantique curates investment-grade mechanical watches and archival chronographs built to pass across generations.",
               "experience_years": "52+",
-              "experience_text": "Years of Horological & Fine Jewellery Mastery",
+              "experience_text": "Years of Swiss Horological & Calibre Mastery",
               "image_primary": "/img/about-watchmaker.webp",
               "image_primary_alt": "Master Swiss horologist assembling a gold mechanical movement",
-              "image_secondary": "/img/about-jeweller.webp",
-              "image_secondary_alt": "Master jeweller setting brilliant-cut diamonds in 18k gold",
+              "image_secondary": "/img/collection-dress.webp",
+              "image_secondary_alt": "Vantique 18k rose gold Grand Feu enamel dress watch",
               "checklist": [
                 "Swiss-Trained Horologists",
-                "Conflict-Free GIA Stones",
-                "Bespoke 18k Gold Casting",
+                "COSC-Certified Timing",
+                "Bespoke Case & Strap Tailoring",
                 "Insured Global Concierge"
               ],
-              "action_button_text": "Meet Our Artisans",
+              "action_button_text": "Meet Our Specialists",
               "action_button_href": "#team",
               "trust_stat_title": "Geneva & New York",
               "trust_stat_subtitle": "Private Collector Vaults"
@@ -264,8 +264,8 @@
               "id": "services",
               "eyebrow": "Curated Collections",
               "title": "Signature Watches &",
-              "title_highlight": "High Jewellery",
-              "subtitle": "From grand-complication tourbillons to bespoke solitaire bridal commissions, explore pieces selected for rarity, symmetry, and timeless grace.",
+              "title_highlight": "Haute Horlogerie",
+              "subtitle": "From grand-complication tourbillons to rare archival dress chronographs, explore timepieces selected for rarity, accuracy, and timeless craft.",
               "cta_text": "Request Private Portfolio",
               "cta_href": "#contact",
               "items": [
@@ -276,63 +276,63 @@
                   "icon": "watch",
                   "title": "Haute Horlogerie Watches",
                   "description": "Limited-production automatic chronographs, perpetual calendars, and tourbillons cased in 18k rose gold and platinum.",
-                  "image": "/img/service-watches.webp",
+                  "image": "/img/collection-tourbillon.webp",
                   "link_text": "Inquire Collection",
                   "link_href": "#contact"
                 },
                 {
-                  "id": "high-jewellery",
+                  "id": "dress-chronometers",
                   "number": "II",
-                  "tag": "Fine Diamonds",
-                  "icon": "gem",
-                  "title": "High Jewellery & Necklaces",
-                  "description": "Graduated riviere necklaces, emerald-cut drop earrings, and couture diamond suites graded D-to-F flawless.",
-                  "image": "/img/service-diamonds.webp",
-                  "link_text": "View Atelier Sets",
-                  "link_href": "#contact"
-                },
-                {
-                  "id": "bespoke-bridal",
-                  "number": "III",
-                  "tag": "Bridal Salon",
-                  "icon": "sparkles",
-                  "title": "Bespoke Engagement & Bridal",
-                  "description": "Hand-forged platinum and champagne gold solitaire rings custom designed around your chosen certified center stone.",
-                  "image": "/img/service-bridal.webp",
-                  "link_text": "Design Your Ring",
+                  "tag": "Chronometers",
+                  "icon": "watch",
+                  "title": "Grand Feu Dress Watches",
+                  "description": "Ultra-thin manual-wind dress references featuring hand-fired enamel dials and Geneva-striped bridges.",
+                  "image": "/img/collection-dress.webp",
+                  "link_text": "Inquire Collection",
                   "link_href": "#contact"
                 },
                 {
                   "id": "calibre-restoration",
-                  "number": "IV",
+                  "number": "III",
                   "tag": "Watch Atelier",
                   "icon": "settings",
                   "title": "Movement Servicing & Restoration",
                   "description": "Complete ultrasonic disassembly, balance regulation, and historic pocket watch conservation inside cleanroom labs.",
-                  "image": "/img/service-restoration.webp",
+                  "image": "/img/collection-movement.webp",
                   "link_text": "Book Service",
                   "link_href": "#contact"
                 },
                 {
                   "id": "estate-timepieces",
-                  "number": "V",
+                  "number": "IV",
                   "tag": "Vault Editions",
                   "icon": "history",
-                  "title": "Estate & Vintage Rarities",
-                  "description": "Collectible mid-century chronographs and archival gemstone brooches vetted for original dials and untouched hallmarks.",
-                  "image": "/img/service-estate.webp",
+                  "title": "Estate & Vintage Watches",
+                  "description": "Collectible mid-century chronographs and archival dress watches vetted for original dials and untouched hallmarks.",
+                  "image": "/img/collection-chronograph.webp",
                   "link_text": "Explore Vault",
                   "link_href": "#contact"
                 },
                 {
                   "id": "private-curation",
-                  "number": "VI",
+                  "number": "V",
                   "tag": "VIP Concierge",
                   "icon": "crown",
                   "title": "Private Collector Advisory",
-                  "description": "Confidential portfolio sourcing, auction representation, and armored doorstep delivery for discerning private clients.",
-                  "image": "/img/service-vault.webp",
-                  "link_text": "Schedule Salon",
+                  "description": "Confidential watch portfolio sourcing, auction representation, and armored doorstep delivery for discerning private clients.",
+                  "image": "/img/collection-vault-roll.webp",
+                  "link_text": "Schedule Viewing",
+                  "link_href": "#contact"
+                },
+                {
+                  "id": "perpetual-moonphase",
+                  "number": "VI",
+                  "tag": "Astronomical",
+                  "icon": "watch",
+                  "title": "Perpetual & Moonphase Editions",
+                  "description": "Astronomical perpetual calendars and precision moonphase calibres crafted in 18k rose gold and platinum.",
+                  "image": "/img/service-watches.webp",
+                  "link_text": "Inquire Collection",
                   "link_href": "#contact"
                 }
               ]
@@ -342,9 +342,9 @@
               "eyebrow": "The Vantique Standard",
               "title": "Crafted Beyond",
               "title_highlight": "Ordinary Measure",
-              "subtitle": "Every timepiece and jewel entering our salon undergoes exhaustive micro-inspection before carrying the Vantique seal.",
-              "image": "/img/why-craftsmanship.webp",
-              "image_alt": "Skeletonized champagne-gold mechanical timepiece with GIA-certified diamonds",
+              "subtitle": "Every mechanical timepiece entering our salon undergoes exhaustive micro-inspection before carrying the Vantique seal.",
+              "image": "/img/collection-tourbillon.webp",
+              "image_alt": "Vantique skeletonized 18k gold tourbillon mechanical timepiece",
               "showcase_badge": "Guaranteed Provenance",
               "items": [
                 {
@@ -353,26 +353,26 @@
                   "title": "72-Hour Timing Certification",
                   "description": "Every mechanical timepiece is amplitude-tested across six positional orientations for chronometric discipline.",
                   "guarantee_text": "Includes signed timing certificate & 5-year mechanical warranty",
-                  "image": "/img/why-craftsmanship.webp",
+                  "image": "/img/collection-tourbillon.webp",
                   "image_alt": "Openworked gold mechanical timepiece tested for chronometric precision"
                 },
                 {
-                  "badge": "02 • Gemology",
-                  "icon": "gem",
-                  "title": "Unmatched Diamond Cut & Fire",
-                  "description": "Our master gemologists accept less than 2% of rough stones, prioritizing Triple-Excellent symmetry.",
-                  "guarantee_text": "Micro-laser inscribed GIA dossier accompanies every centerpiece",
-                  "image": "/img/service-diamonds.webp",
-                  "image_alt": "GIA-certified flawless diamond necklace and matching earrings"
+                  "badge": "02 • Authenticity",
+                  "icon": "award",
+                  "title": "Macro Movement Verification",
+                  "description": "Every vintage and modern watch undergoes serial, bridge-engraving, and case-hallmark forensics.",
+                  "guarantee_text": "Lifetime authenticity guarantee backed by archival dossier",
+                  "image": "/img/collection-chronograph.webp",
+                  "image_alt": "Authenticated vintage gold chronograph watch under inspection"
                 },
                 {
-                  "badge": "03 • Artisanship",
-                  "icon": "award",
-                  "title": "Microscope Hand-Setting",
-                  "description": "Pavé and invisible mountings are executed under stereo microscopes to minimize precious metal visibility.",
-                  "guarantee_text": "Complimentary annual prong inspection & ultrasonic refinement",
-                  "image": "/img/about-jeweller.webp",
-                  "image_alt": "Master jeweller hand-setting diamonds into 18k gold with precision tweezers"
+                  "badge": "03 • Conservation",
+                  "icon": "settings",
+                  "title": "Cleanroom Atelier Servicing",
+                  "description": "Master watchmakers overhaul mechanical calibres using genuine Swiss parts while preserving original patina.",
+                  "guarantee_text": "Complimentary annual water-resistance & bracelet refinement",
+                  "image": "/img/collection-movement.webp",
+                  "image_alt": "Watchmaker servicing mechanical watch movement gears under magnification"
                 },
                 {
                   "badge": "04 • Security",
@@ -380,20 +380,20 @@
                   "title": "Armored Insured Dispatch",
                   "description": "Discreet bonded courier delivery with full Lloyd's transit underwriting direct to your residence or vault.",
                   "guarantee_text": "100% insured door-to-door signature handover worldwide",
-                  "image": "/img/service-vault.webp",
+                  "image": "/img/collection-vault-roll.webp",
                   "image_alt": "Private vault lounge watch roll and presentation box prepared for insured dispatch"
                 }
               ]
             },
             "team": {
               "id": "team",
-              "eyebrow": "Master Artisans",
+              "eyebrow": "Master Horologists",
               "title": "Specialists Behind",
-              "title_highlight": "Every Creation",
-              "subtitle": "Meet the accredited horologists, GIA gemologists, and bespoke designers guiding every Vantique acquisition.",
+              "title_highlight": "Every Calibre",
+              "subtitle": "Meet the accredited horologists, movement conservators, and watch advisors guiding every Vantique acquisition.",
               "autoplay_ms": 3800,
-              "prev_aria": "Previous artisan",
-              "next_aria": "Next artisan",
+              "prev_aria": "Previous specialist",
+              "next_aria": "Next specialist",
               "members": [
                 {
                   "name": "Henri Laurent",
@@ -404,21 +404,21 @@
                 },
                 {
                   "name": "Camille Vance",
-                  "role": "Head Gemologist (GIA)",
+                  "role": "Head of Authentication",
                   "image": "/img/team-2.webp",
                   "experience": "19 Years Exp.",
-                  "specialty": "Rare Fancy Diamonds & Sapphires"
+                  "specialty": "Archival Dial & Case Forensics"
                 },
                 {
                   "name": "Julian Sterling",
-                  "role": "Bespoke Jewellery Director",
+                  "role": "Chronograph Director",
                   "image": "/img/team-3.webp",
                   "experience": "22 Years Exp.",
-                  "specialty": "Platinum Bridal & Couture Suites"
+                  "specialty": "Split-Seconds & Perpetuals"
                 },
                 {
                   "name": "Elena Rostova",
-                  "role": "Vintage & Estate Curator",
+                  "role": "Vintage Watch Curator",
                   "image": "/img/team-4.webp",
                   "experience": "16 Years Exp.",
                   "specialty": "Archival Dress Watches & Auctions"
@@ -427,37 +427,37 @@
             },
             "process": {
               "id": "process",
-              "eyebrow": "Bespoke Experience",
+              "eyebrow": "Collector Experience",
               "title": "From Consultation to",
               "title_highlight": "Heirloom Handover",
-              "subtitle": "Every bespoke ring commission and rare calibre acquisition unfolds across four private atelier milestones.",
+              "subtitle": "Every rare calibre acquisition and watch servicing commission unfolds across four private atelier milestones.",
               "steps": [
                 {
                   "step": "01",
                   "icon": "compass",
                   "title": "Private Reference Briefing",
-                  "description": "Consult one-on-one with our salon advisor in person or securely online to define desired references or diamond grades.",
+                  "description": "Consult one-on-one with our watch advisor in person or securely online to define desired references and complications.",
                   "tag": "Confidential Patron Dossier"
                 },
                 {
                   "step": "02",
                   "icon": "watch",
                   "title": "Chronometric & Loupe Audit",
-                  "description": "Examine six-position timing results, movement macro imagery, and micro-inscribed GIA certificates before reservation.",
+                  "description": "Examine six-position timing results, movement macro imagery, and archival extract documentation before reservation.",
                   "tag": "Verified Provenance Check"
                 },
                 {
                   "step": "03",
-                  "icon": "gem",
-                  "title": "Master Sizing & Sculpting",
-                  "description": "Workshop horologists regulate gold bracelets and master setters finalize platinum prongs around your exact measurements.",
+                  "icon": "watch",
+                  "title": "Strap & Bracelet Sizing",
+                  "description": "Workshop horologists regulate gold bracelets and tailor hand-stitched alligator straps around your exact wrist profile.",
                   "tag": "Geneva Workshop Precision"
                 },
                 {
                   "step": "04",
                   "icon": "sparkles",
                   "title": "Armored Concierge Delivery",
-                  "description": "Receive your timepiece or jewel inside an engraved walnut travel trunk via fully insured bonded logistics.",
+                  "description": "Receive your timepiece inside an engraved walnut travel trunk via fully insured bonded logistics.",
                   "tag": "Worldwide Lloyd's Underwritten"
                 }
               ]
@@ -467,7 +467,7 @@
               "eyebrow": "Clientele Reflections",
               "title": "Trusted by Discerning",
               "title_highlight": "Collectors",
-              "subtitle": "Private reflections from patrons who commissioned bespoke pieces and acquired rare calibres through our salon.",
+              "subtitle": "Private reflections from patrons who acquired rare mechanical calibres and entrusted heirloom watches through our salon.",
               "overall_rating": "4.9 / 5.0",
               "reviews_count": "420+ Verified Patrons",
               "prev_aria": "Previous patron review",
@@ -483,12 +483,12 @@
                   "acquisition": "Heritage Chronograph Acquisition"
                 },
                 {
-                  "quote": "Camille guided us privately through dozens of D-flawless oval stones until our bespoke platinum engagement setting felt effortlessly balanced.",
+                  "quote": "Camille walked us privately through six-position timing sheets and movement macros until we secured the exact perpetual calendar reference.",
                   "name": "Victoria Chen",
                   "role": "Architectural Partner, New York",
                   "avatar": "/img/testimonial-2.webp",
                   "rating": 5,
-                  "acquisition": "Bespoke Solitaire Commission"
+                  "acquisition": "Perpetual Calendar Acquisition"
                 },
                 {
                   "quote": "Their annual watch servicing and cleanroom movement overhaul returned my grandfather's heirloom timepiece to chronometer accuracy.",
@@ -505,7 +505,7 @@
               "eyebrow": "Contact Us",
               "title": "Reserve a Private",
               "title_highlight": "Salon Viewing",
-              "subtitle": "Connect directly with our senior horologist or bridal concierge for discreet viewings, bespoke sketches, or watch servicing.",
+              "subtitle": "Connect directly with our senior horologist for discreet watch viewings, reference sourcing, or movement servicing.",
               "info": {
                 "address_title": "Flagship Salon",
                 "address": "123 Education Lane, New York, NY 10001",
@@ -522,27 +522,27 @@
               },
               "form": {
                 "form_title": "Request a Private Consultation",
-                "form_subtitle": "Share your preferred collection or commission inquiry and an accredited specialist will respond promptly.",
+                "form_subtitle": "Share your preferred watch reference or servicing inquiry and an accredited horologist will respond promptly.",
                 "services_label": "Area of Interest",
                 "services_placeholder": "Select Area of Interest *",
                 "services_options": [
                   "Luxury Timepiece",
-                  "High Jewellery",
-                  "Bespoke Bridal",
+                  "Grand Complications",
+                  "Vintage & Estate Watches",
                   "Watch Servicing",
-                  "Estate Appraisal"
+                  "Reference Sourcing"
                 ],
                 "first_name_placeholder": "First Name *",
                 "last_name_placeholder": "Last Name *",
                 "phone_placeholder": "Phone Number *",
                 "email_placeholder": "Email Address *",
                 "subject_placeholder": "Preferred Reference / Inquiry Subject *",
-                "message_placeholder": "Tell us about the timepiece, gemstone, or occasion *",
+                "message_placeholder": "Tell us about the calibre, reference, or servicing request *",
                 "submit_button": "Schedule Private Viewing",
                 "submit_loading": "Reserving Concierge...",
                 "error_required": "Please complete all required fields before submitting your request.",
                 "success_title": "Private Inquiry Registered",
-                "success_message": "Thank you for contacting Vantique. A dedicated horologist or gemologist will reach out within two business hours.",
+                "success_message": "Thank you for contacting Vantique. A dedicated horologist will reach out within two business hours.",
                 "reset_button": "Send Another Request"
               }
             },
@@ -550,35 +550,35 @@
               "id": "faq",
               "eyebrow": "Atelier FAQ",
               "title": "Questions on Provenance &",
-              "title_highlight": "Bespoke Care",
-              "subtitle": "Essential details regarding gemstone grading, mechanical warranty coverage, and private concierge acquisitions.",
+              "title_highlight": "Calibre Care",
+              "subtitle": "Essential details regarding COSC timing certification, mechanical warranty coverage, and private concierge acquisitions.",
               "categories": [
                 "All Inquiries",
                 "Timepieces",
-                "Jewellery",
+                "Servicing",
                 "Concierge"
               ],
               "support_box": {
                 "title": "Seek Tailored Sourcing Advice?",
-                "subtitle": "Speak directly with our senior horologist or head gemologist regarding specific references or loose diamonds.",
+                "subtitle": "Speak directly with our senior horologist regarding specific references, movement specs, or strap sizing.",
                 "button_text": "Contact Salon Concierge",
                 "button_href": "#contact"
               },
               "items": [
                 {
-                  "category": "Jewellery",
-                  "question": "Do all Vantique diamonds include independent laboratory certification?",
-                  "answer": "Yes. Every solitaire diamond above 0.50 carats is accompanied by an original GIA dossier along with microscopic laser girdle verification confirming ethical origin."
+                  "category": "Timepieces",
+                  "question": "Are all Vantique mechanical watches independently timing-certified?",
+                  "answer": "Yes. Every Vantique timepiece completes six-position chronometric regulation and ships with a signed timing dossier and 5-year mechanical warranty."
                 },
                 {
-                  "category": "Timepieces",
+                  "category": "Servicing",
                   "question": "How long does a complete mechanical watch movement overhaul take?",
                   "answer": "Standard automatic calibres complete full ultrasonic servicing and six-position regulation within 3 to 4 weeks; grand complications typically require 6 to 8 weeks."
                 },
                 {
-                  "category": "Jewellery",
-                  "question": "How far in advance should we begin a bespoke bridal ring commission?",
-                  "answer": "We recommend 4 to 6 weeks from initial diamond viewing to hand-forged platinum setting so our master setters can sculpt every claw specifically around your stone."
+                  "category": "Servicing",
+                  "question": "Can I request bespoke strap leather and clasp sizing before delivery?",
+                  "answer": "Yes. Our atelier prepares hand-stitched alligator or calfskin straps and sizes bracelet links precisely to your wrist measurements prior to dispatch."
                 },
                 {
                   "category": "Timepieces",
